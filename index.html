@@ -35,9 +35,9 @@ body.light {
   --bg2:      oklch(93% 0.008 75);
   --bg3:      oklch(88% 0.010 75);
   --text:     oklch(14% 0.010 60);
-  --text-dim: oklch(38% 0.010 60);
-  --text-dimmer: oklch(58% 0.010 60);
-  --border:   oklch(80% 0.010 75);
+  --text-dim: oklch(32% 0.010 60);
+  --text-dimmer: oklch(48% 0.010 60);
+  --border:   oklch(68% 0.010 75);
 }
 
 html { scroll-behavior: smooth; }
@@ -126,7 +126,7 @@ section { padding: 120px 48px; text-align: center; }
 /* ─── AI LAB ─── */
 #ailab { background: var(--bg); }
 .lab-intro { max-width: 640px; margin: 0 auto 56px; font-size: 15px; color: var(--text-dim); line-height: 1.8; }
-.lab-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--border); max-width: 760px; margin: 0 auto; text-align: left; }
+.lab-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); max-width: 1100px; margin: 0 auto; text-align: left; }
 .lab-card { background: var(--bg); padding: 40px 36px; transition: background 0.3s; display: flex; flex-direction: column; }
 .lab-card:hover { background: var(--bg2); }
 .lab-status { font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--accent); color: var(--accent); font-weight: 500; align-self: flex-start; margin-bottom: 20px; }
@@ -157,10 +157,10 @@ section { padding: 120px 48px; text-align: center; }
 .tl-tag { font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--border); color: var(--text-dimmer); font-weight: 500; }
 
 /* ─── TESTIMONIALS ─── */
-#testimonials { background: var(--bg); }
+#testimonials { background: var(--bg2); }
 .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--border); max-width: 1100px; margin: 0 auto; text-align: left; }
-.testimonial-card { background: var(--bg); padding: 44px 40px; transition: background 0.3s; }
-.testimonial-card:hover { background: var(--bg2); }
+.testimonial-card { background: var(--bg2); padding: 44px 40px; transition: background 0.3s; }
+.testimonial-card:hover { background: var(--bg3); }
 .t-avatar {
   width: 72px; height: 72px; border-radius: 50%; margin-bottom: 24px;
   display: flex; align-items: center; justify-content: center;
@@ -182,10 +182,10 @@ section { padding: 120px 48px; text-align: center; }
 .t-li a:hover { border-color: var(--accent); }
 
 /* ─── BLOG ─── */
-#blog { background: var(--bg2); }
-.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--border); max-width: 1100px; margin: 0 auto; text-align: left; }
-.blog-card { background: var(--bg2); padding: 40px 36px; cursor: pointer; transition: background 0.3s; text-decoration: none; display: block; }
-.blog-card:hover { background: var(--bg3); }
+#blog { background: var(--bg); }
+.blog-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; background: var(--border); max-width: 1100px; margin: 0 auto; text-align: left; }
+.blog-card { background: var(--bg); padding: 40px 36px; cursor: pointer; transition: background 0.3s; text-decoration: none; display: block; }
+.blog-card:hover { background: var(--bg2); }
 .blog-cat { font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 16px; }
 .blog-title { font-family: var(--serif); font-size: 22px; font-weight: 400; line-height: 1.25; color: var(--text); margin-bottom: 12px; }
 .blog-excerpt { font-size: 13px; color: var(--text-dimmer); line-height: 1.65; }
@@ -193,7 +193,7 @@ section { padding: 120px 48px; text-align: center; }
 .blog-card:hover .blog-read-more { border-color: var(--accent); }
 
 /* ─── CONNECT ─── */
-#connect { background: var(--bg); text-align: center; padding: 140px 48px; }
+#connect { background: var(--bg2); text-align: center; padding: 140px 48px; }
 .connect-title { font-family: var(--serif); font-size: clamp(48px, 8vw, 108px); font-weight: 300; line-height: 0.95; color: var(--text); margin-bottom: 32px; }
 .connect-title em { font-style: italic; color: var(--accent); }
 .connect-sub { font-size: 16px; color: var(--text-dim); max-width: 480px; margin: 0 auto 48px; line-height: 1.7; }
@@ -248,9 +248,9 @@ footer a { color: var(--accent); text-decoration: none; }
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-eyebrow">Barcelona, Spain · Global IT Program Manager</div>
+  <div class="hero-eyebrow">Barcelona, Spain · Senior IT Program Manager</div>
   <h1 class="hero-title">Oscar<br><em>Soto</em></h1>
-  <p class="hero-sub">Telecoms Engineer turned IT Manager. Bridging deep technical expertise with cross-industry leadership at multinational level.</p>
+  <p class="hero-sub">Telecoms Engineer turned IT Manager. Bridging deep technical expertise with cross-industry leadership at multinational level, and building AI tools along the way.</p>
   <div class="hero-actions">
     <a href="#work" class="btn-primary">View Experience</a>
     <a href="#connect" class="btn-ghost">Connect</a>
@@ -269,14 +269,14 @@ footer a { color: var(--accent); text-decoration: none; }
       <div class="about-body reveal">
         <p>Based in Barcelona, I'm a Telecoms Engineer working as Senior IT Program Manager at dsm-firmenich, a global company operating across nutrition, health and beauty. I started my career in network engineering and transitioned into management in 2015 — since then delivering high-visibility global programs with budget ownership, executive reporting, and cross-functional teams spanning multiple countries and vendors.</p>
         <p>My track record covers four industries: chemical, pharma, aeronautical and automotive — each with its own regulatory constraints, stakeholder culture and delivery pace. That breadth shapes how I approach complexity: with structure, adaptability, and a bias for clarity over process. I've also served as TFM Tutor at La Salle University (Barcelona), guiding Master's students through their final projects in Project Management.</p>
-        <p>I write about practical PM and leadership at <a href="https://www.pmtricks.net" target="_blank">pmtricks.net</a> and on Medium. Away from work, I play padel, hit the gym, and read — mostly fantasy and historical fiction (Sanderson, Gómez-Jurado, Molist).</p>
+        <p>I also run <a href="https://tudineroalminuto.com" target="_blank">Tu Dinero Al Minuto</a>, a channel and website that explains personal finance in one minute. I write about practical project management and leadership at <a href="https://www.pmtricks.net" target="_blank">pmtricks.net</a>. Away from work: padel, the gym, and reading — mostly fantasy and historical fiction (Sanderson, Gómez-Jurado, Molist).</p>
       </div>
       <div class="about-tags reveal">
         <span class="tag">Telecoms Engineering</span>
         <span class="tag">Project Management</span>
-        <span class="tag">Service Management</span>
+        <span class="tag">AI Superpowers</span>
         <span class="tag">Barcelona</span>
-        <span class="tag">ES · CAT · EN · FR</span><span class="tag">TFM Tutor · La Salle</span><span class="tag">Medium Writer</span>
+        <span class="tag">ES · CAT · EN · FR</span><span class="tag">TFM Tutor · La Salle</span><span class="tag">Content Creator</span>
       </div>
     </div>
     <div class="about-photo-wrap reveal">
@@ -293,38 +293,38 @@ footer a { color: var(--accent); text-decoration: none; }
     <div class="skill-card">
       <div class="skill-number">01</div>
       <div class="skill-name">Program Management</div>
-      <div class="skill-desc">End-to-end delivery of complex global IT programs. Scope, timeline, budget and risk management with C-level stakeholder reporting across multiple industries.</div>
-      <div class="cert-badges"><span class="cert-badge">PRINCE2</span><span class="cert-badge">Scrum Manager</span></div>
+      <div class="skill-desc">End-to-end delivery of complex global IT programs: scope, timeline, budget and risk. C-level stakeholder reporting, service delivery frameworks, SLA and KPI management.</div>
+      <div class="cert-badges"><span class="cert-badge">PRINCE2</span><span class="cert-badge">Scrum Manager</span><span class="cert-badge">ITIL</span></div>
     </div>
     <div class="skill-card">
       <div class="skill-number">02</div>
-      <div class="skill-name">Leadership, Coaching &amp; Teaching</div>
-      <div class="skill-desc">Leading cross-functional teams and external vendors across geographies. TFM Tutor at La Salle University and regular contributor at pmtricks.net &amp; Medium.</div>
-      <div class="cert-badges"><span class="cert-badge">NLP Master Practitioner</span><span class="cert-badge">TFM Tutor · La Salle</span></div>
+      <div class="skill-name">AI Superpowers</div>
+      <div class="skill-desc">Building and shipping AI tools for real work: project assessment and meeting analysis, focused on what AI changes in delivery, not on the hype. The same approach powers a personal-finance channel I run on the side.</div>
+      <div class="cert-badges"><span class="cert-badge">AI Tools</span><span class="cert-badge">AI Lab</span></div>
     </div>
     <div class="skill-card">
       <div class="skill-number">03</div>
+      <div class="skill-name">Leadership, Coaching &amp; Teaching</div>
+      <div class="skill-desc">Leading cross-functional teams and external vendors across geographies. TFM Tutor at La Salle University, writing at pmtricks.net and running Tu Dinero Al Minuto.</div>
+      <div class="cert-badges"><span class="cert-badge">NLP Master Practitioner</span><span class="cert-badge">TFM Tutor · La Salle</span></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-number">04</div>
       <div class="skill-name">Cross-Industry Experience</div>
       <div class="skill-desc">Chemical · Pharma · Aeronautical · Automotive. Adapting rapidly to sector-specific constraints, regulations and stakeholder cultures.</div>
       <div class="cert-badges"><span class="cert-badge">4 Industries</span></div>
     </div>
     <div class="skill-card">
-      <div class="skill-number">04</div>
+      <div class="skill-number">05</div>
       <div class="skill-name">IT Engineering</div>
       <div class="skill-desc">Solid technical foundation in networking, infrastructure and enterprise systems — the backbone that gives every management decision practical grounding.</div>
       <div class="cert-badges"><span class="cert-badge">Cisco CCNA</span><span class="cert-badge">Sonicwall CSSA</span></div>
     </div>
     <div class="skill-card">
-      <div class="skill-number">05</div>
+      <div class="skill-number">06</div>
       <div class="skill-name">Education &amp; Languages</div>
       <div class="skill-desc">Telecoms Engineer + Master in Project Management (La Salle, Barcelona). Fluent in Spanish, Catalan and English (CAE). Intermediate French (B1).</div>
       <div class="cert-badges"><span class="cert-badge">CAE English</span><span class="cert-badge">French B1</span></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-number">06</div>
-      <div class="skill-name">Service Management</div>
-      <div class="skill-desc">Designing and improving IT service delivery frameworks. SLA management, KPI reporting, continuous improvement and service financial tracking.</div>
-      <div class="cert-badges"><span class="cert-badge">ITIL Foundation v3</span></div>
     </div>
   </div>
 </section>
@@ -411,8 +411,31 @@ footer a { color: var(--accent); text-decoration: none; }
 <section id="ailab">
   <div class="section-label reveal">Built to Solve</div>
   <h2 class="section-title reveal">AI <em>Lab</em></h2>
-  <p class="lab-intro reveal">I build AI tools to solve problems I run into. At work and beyond.</p>
+  <p class="lab-intro reveal">Side projects where I build, test and explain: AI tools for work, and a channel that makes personal finance simple.</p>
   <div class="lab-grid reveal">
+    <div class="lab-card">
+      <div class="lab-status">Live</div>
+      <div class="lab-header">
+        <img class="lab-icon" src="uploads/tudineroalminuto-logo.png" alt="Tu Dinero Al Minuto logo" width="34" height="34" style="border-radius:50%">
+        <div class="lab-name">Tu Dinero Al Minuto</div>
+      </div>
+      <div class="lab-tagline">Personal finance, explained in one minute</div>
+      <div class="lab-desc">A Spanish-language channel and website that explains saving, index funds, markets and companies in one-minute videos, with articles and calculators that do the maths in front of you. No gurus, no promises of wealth.</div>
+      <a href="https://tudineroalminuto.com" target="_blank" class="lab-link">Visit it →</a>
+    </div>
+    <div class="lab-card">
+      <div class="lab-status">Live</div>
+      <div class="lab-header">
+        <svg class="lab-icon" width="22" height="22" viewBox="0 0 88 88" aria-hidden="true">
+          <rect x="8" y="8" width="72" height="72" rx="20" fill="#16A34A"/>
+          <path d="M27 45 L39 57 L61 31" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <div class="lab-name">MeetCheck</div>
+      </div>
+      <div class="lab-tagline">Paste the invite. We'll tell you if it's worth showing up.</div>
+      <div class="lab-desc">Turns your meeting invite into a 4-point structural verdict — clear agenda, decision on the table, right duration, needs to be live — plus the real cost of the room, calculated on the spot.</div>
+      <a href="https://meetcheck.app" target="_blank" class="lab-link">Try it →</a>
+    </div>
     <div class="lab-card">
       <div class="lab-status">Live</div>
       <div class="lab-header">
@@ -428,19 +451,6 @@ footer a { color: var(--accent); text-decoration: none; }
       <div class="lab-tagline">AI Superpowers for Project Managers</div>
       <div class="lab-desc">Turns project assessment from gut-feeling guesswork into a 60-second AI-powered analysis — risk register, stakeholder map, dependency map and mitigation plan, built for PMs who need answers, not more spreadsheets.</div>
       <a href="https://radarlens.app" target="_blank" class="lab-link">Try it →</a>
-    </div>
-    <div class="lab-card">
-      <div class="lab-status">Live</div>
-      <div class="lab-header">
-        <svg class="lab-icon" width="22" height="22" viewBox="0 0 88 88" aria-hidden="true">
-          <rect x="8" y="8" width="72" height="72" rx="20" fill="#16A34A"/>
-          <path d="M27 45 L39 57 L61 31" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        </svg>
-        <div class="lab-name">MeetCheck</div>
-      </div>
-      <div class="lab-tagline">Paste the invite. We'll tell you if it's worth showing up.</div>
-      <div class="lab-desc">Turns your meeting invite into a 4-point structural verdict — clear agenda, decision on the table, right duration, needs to be live — plus the real cost of the room, calculated on the spot.</div>
-      <a href="https://meetcheck.app" target="_blank" class="lab-link">Try it →</a>
     </div>
   </div>
 </section>
@@ -495,21 +505,28 @@ footer a { color: var(--accent); text-decoration: none; }
       <div class="blog-excerpt">Scope, time and cost — the three balls every PM must keep in the air simultaneously. A practical breakdown of the most fundamental concept in project delivery.</div>
       <div class="blog-read-more">Read on pmtricks.net →</div>
     </a>
-    <a href="https://www.pmtricks.net/2023/01/chatgpt-project.html" class="blog-card" target="_blank">
-      <div class="blog-cat">AI &amp; Project Management</div>
-      <div class="blog-title">ChatGPT's Recommended Project Management Methodology</div>
-      <div class="blog-excerpt">What does AI say about Agile, Scrum, Waterfall and Kanban? A fascinating experiment that sparked a wide debate in the PM community.</div>
-      <div class="blog-read-more">Read on pmtricks.net →</div>
-    </a>
     <a href="https://www.pmtricks.net/2022/01/minutes-automatization-onenote.html" class="blog-card" target="_blank">
       <div class="blog-cat">Productivity</div>
       <div class="blog-title">Meeting Minutes Automation with OneNote</div>
       <div class="blog-excerpt">Stop writing minutes from scratch. A step-by-step guide to automating meeting documentation using OneNote — one of the most practical tips on this blog.</div>
       <div class="blog-read-more">Read on pmtricks.net →</div>
     </a>
+    <a href="https://tudineroalminuto.com/fondos/comisiones-fondos-inversion/" class="blog-card" target="_blank">
+      <div class="blog-cat">Finanzas personales · En español</div>
+      <div class="blog-title">Comisiones de los fondos de inversión: la cuenta que casi nadie hace</div>
+      <div class="blog-excerpt">Dos personas invierten lo mismo durante 25 años. Solo cambia la comisión. De Tu Dinero Al Minuto, mi canal y web de finanzas personales en un minuto.</div>
+      <div class="blog-read-more">Read on tudineroalminuto.com →</div>
+    </a>
+    <a href="https://tudineroalminuto.com/calculadoras/" class="blog-card" target="_blank">
+      <div class="blog-cat">Calculadoras · En español</div>
+      <div class="blog-title">Calculadoras de finanzas personales: haz las cuentas tú mismo</div>
+      <div class="blog-excerpt">Interés compuesto, comisiones, inflación y fondo de emergencia. Mueve los números y mira qué pasa con tu dinero, sin registrarte y en menos de un minuto.</div>
+      <div class="blog-read-more">Try them on tudineroalminuto.com →</div>
+    </a>
   </div>
-  <div class="section-cta reveal">
-    <a href="https://www.pmtricks.net" target="_blank" class="btn-ghost">All posts on pmtricks.net →</a>
+  <div class="section-cta reveal" style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap">
+    <a href="https://www.pmtricks.net" target="_blank" class="btn-ghost">More PM tips on pmtricks.net →</a>
+    <a href="https://tudineroalminuto.com" target="_blank" class="btn-ghost">More money tips on tudineroalminuto.com →</a>
   </div>
 </section>
 
@@ -517,18 +534,17 @@ footer a { color: var(--accent); text-decoration: none; }
 <section id="connect">
   <div class="section-label reveal">Get in Touch</div>
   <h2 class="connect-title reveal">Let's <em>Connect</em></h2>
-  <p class="connect-sub reveal">Open to new opportunities, collaborations and conversations about IT leadership, project management or knowledge sharing.</p>
+  <p class="connect-sub reveal">Open to collaborations and conversations about IT leadership, project management, AI tools or knowledge sharing.</p>
   <div class="connect-links reveal">
     <a href="mailto:connect@oscarsoto.net" class="connect-link primary">✉ Email me</a>
     <a href="https://www.linkedin.com/in/oscarsa85/en" target="_blank" class="connect-link">LinkedIn</a>
-    <a href="https://www.pmtricks.net" target="_blank" class="connect-link">pmtricks.net</a>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <div>© 2026 Oscar Soto · Barcelona, Spain</div>
-  <div><a href="https://www.pmtricks.net" target="_blank">pmtricks.net</a></div>
+  <div><a href="https://www.pmtricks.net" target="_blank">pmtricks.net</a> · <a href="https://tudineroalminuto.com" target="_blank">tudineroalminuto.com</a></div>
 </footer>
 
 
